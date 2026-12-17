@@ -1,116 +1,74 @@
 <div align="center">
 
-<img src="https://ondrejmottl.github.io/teaching/SPROuT/sprout_logo_white.jpg" width="200" alt="SPROuT Logo">
+<a href="https://cuni-sprout.github.io/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_wordmark.webp" width="320" alt="SPROuT logo: the word SPROuT in green and blue letters with leaves growing from them"></a>
 
-# SPROuT
+### Plant good habits to grow strong research
 
-## Science Powered through Reproducibility, Openness, and Teamwork
+**Science Powered through Reproducibility, Openness, and Teamwork**: a five-day intensive course on reproducible, open and collaborative research with R, Git, GitHub and Quarto, for MSc and PhD students in biology.
+Taught in English at the Faculty of Science, Charles University, as course [MB120C26](https://is.cuni.cz/studium/predmety/index.php?id=d05883cb77201986e76bb53ceefb99e1&tid=&do=predmet&kod=MB120C26).
 
-| **📚 Course Info** | **🎓 Academic** | **✅ Status** |
-|:---:|:---:|:---:|
-| ![Semester](https://img.shields.io/badge/Semester-Winter_2025%2F26-blue) | [![SIS Code](https://img.shields.io/badge/SIS-MB120C26-blue)](https://is.cuni.cz/studium/predmety/index.php?id=d05883cb77201986e76bb53ceefb99e1&tid=&do=predmet&kod=MB120C26) | ![Status](https://img.shields.io/badge/Status-Active-green) |
-| ![Duration](https://img.shields.io/badge/Duration-5_Days-blue) | ![Level](https://img.shields.io/badge/Level-Master%27s_%26_PhD-green) | ![Language](https://img.shields.io/badge/Language-English-blue) |
-| ![Dates](https://img.shields.io/badge/Dates-Jan_26--30_2026-orange) | ![Venue](https://img.shields.io/badge/Venue-Dept._of_Botany-blue) |  |
+**[Course website](https://cuni-sprout.github.io/)** · [Set up your computer](https://cuni-sprout.github.io/setup/) · [Forum](https://github.com/orgs/CUNI-SPRouT/discussions)
 
 </div>
 
----
+## Five days, one theme each
 
-## 🎯 About the Course
+<table>
+<tr>
+<td align="center" width="20%">
+<a href="https://cuni-sprout.github.io/day1/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_badge_organise.png" width="88" alt=""></a><br>
+<sub>DAY 1</sub><br>
+<b><a href="https://cuni-sprout.github.io/day1/">Organise</a></b><br>
+<sub>Lay the foundations for tidy, reproducible research.</sub>
+</td>
+<td align="center" width="20%">
+<a href="https://cuni-sprout.github.io/day2/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_badge_analyse.png" width="88" alt=""></a><br>
+<sub>DAY 2</sub><br>
+<b><a href="https://cuni-sprout.github.io/day2/">Analyse</a></b><br>
+<sub>Write readable, transparent, scalable and maintainable code.</sub>
+</td>
+<td align="center" width="20%">
+<a href="https://cuni-sprout.github.io/day3/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_badge_save.png" width="88" alt=""></a><br>
+<sub>DAY 3</sub><br>
+<b><a href="https://cuni-sprout.github.io/day3/">Save</a></b><br>
+<sub>Never lose your work again.</sub>
+</td>
+<td align="center" width="20%">
+<a href="https://cuni-sprout.github.io/day4/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_badge_collaborate.png" width="88" alt=""></a><br>
+<sub>DAY 4</sub><br>
+<b><a href="https://cuni-sprout.github.io/day4/">Collaborate</a></b><br>
+<sub>Work smarter together.</sub>
+</td>
+<td align="center" width="20%">
+<a href="https://cuni-sprout.github.io/day5/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_badge_publish.png" width="88" alt=""></a><br>
+<sub>DAY 5</sub><br>
+<b><a href="https://cuni-sprout.github.io/day5/">Publish</a></b><br>
+<sub>Communicate your work transparently and reproducibly.</sub>
+</td>
+</tr>
+</table>
 
-A comprehensive workshop for master's and PhD students focused on mastering **reproducibility**, **openness**, and **teamwork** in scientific research. Over five intensive days, participants will develop practical skills in modern research workflows, version control, collaborative project management, and open science practices.
+The dates of the next run, and the slides, code and data of each day, are on the [course website](https://cuni-sprout.github.io/).
 
-**Institution**: Faculty of Science, Charles University  
+## What you will be able to do
 
-## 🎓 Expected Learning Outcomes
+- Structure and manage research projects for maximum reproducibility.
+- Write clean, transparent and maintainable code using R and tidyverse principles.
+- Apply version control through Git and GitHub effectively.
+- Collaborate within research teams using project management tools.
+- Publish reproducible outputs using Quarto and share them openly following FAIR principles.
 
-By the end of SPROuT, you'll be able to:
+## Who it is for
 
-✅ **Structure and manage research projects** for maximum reproducibility  
-✅ **Write clean, transparent, and maintainable code** using R and tidyverse principles  
-✅ **Apply version control** through Git and GitHub effectively  
-✅ **Collaborate within research teams** using project management tools  
-✅ **Publish reproducible outputs** using Quarto and share them openly following FAIR principles
+MSc and PhD students in biology who analyse data in R.
+Your experience with R and Git can vary: each day starts from the basics, and optional extras go further.
 
-## 🛠️ Key Skills Developed
+## Who teaches it
 
-- 🌐 **Open Science**: Understand and apply FAIR principles
-- 💻 **Version Control**: Master Git/GitHub workflows (branching, merging, conflict resolution)
-- 🤝 **Collaboration**: Use Issues, Milestones, Projects, and Discussions
-- 📝 **Coding Etiquette**: Follow best practices and style guides
-- 🗃️ **Project Management**: Structure reproducible research projects
-- 📊 **Data Analysis**: Use tidyverse for clean, readable data workflows
-- 📖 **Communication**: Create reproducible reports and presentations with Quarto
+[Ondřej Mottl](https://ondrejmottl.github.io/), Department of Botany, Faculty of Science, Charles University.
+Also by the same teacher: [Biostatistika a plánování ekologických pokusů](https://cuni-natur-biostatistics.github.io/) (MB120P163, in Czech).
 
----
+## Licence
 
-## 📅 5-Day Course Structure
-
-Note that materials are only available for signed-up participants.
-
-### **Day 1: ORGANISE** 🗂
-
-*Lay the foundations for tidy, reproducible research*
-
-- Introduction to Open Science and reproducibility crisis
-- Project compartmentalization and folder structures
-- RStudio IDE and R projects
-- The `{here}` and `{renv}` packages
-- Best practices for file organization
-
-### **Day 2: ANALYSE** 📊
-
-*Write readable, transparent, scalable, and maintainable code*
-
-- R coding conventions and style guides
-- Data immutability principles (file, object, column levels)
-- Introduction to `{tidyverse}` ecosystem
-- Data manipulation with `{dplyr}` and `{tidyr}`
-- Functional programming with `{purrr}`
-
-### **Day 3: SAVE** 💾
-
-*Never lose your work again*
-
-- Version control concepts and terminology
-- Git fundamentals: commits, branches, merging
-- GitHub workflows: clone, pull, push, pull requests
-- Resolving merge conflicts
-- Collaborative coding practices
-
-### **Day 4: COLLABORATE** 🤝
-
-*Work smarter together*
-
-- Collaboration structures and communication planning
-- Writing comprehensive README files and badges
-- GitHub Discussions and Wikis
-- Task management with Issues, Labels, and Milestones
-- GitHub Projects for workflow management
-
-### **Day 5: PUBLISH** 📖
-
-*Communicate your work transparently and reproducibly*
-
-- FAIR principles for research data
-- Open Science practices and licensing
-- Creating DOIs with Zenodo integration
-- Literate programming with Quarto
-- Building and deploying websites via GitHub Pages
-
----
-
-## 👤 Instructor
-
-**Ondřej Mottl**  
-Department of Botany, Faculty of Science, Charles University  
-[Personal Website](https://ondrejmottl.github.io/) | [Laboratory](https://ondrejmottl.github.io/lab/about_the_lab.html) | [GitHub](https://github.com/OndrejMottl)
-
----
-
-<div align="center">
-
-**Ready to transform your research workflow?**  
-**Join us for SPROuT Winter 2025/26!** 🚀
-
-</div>
+The course website is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for its text and MIT for its code; course materials in public repositories carry the same licence.
+The SPROuT logo is excluded.
