@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://cuni-sprout.github.io/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_tile.png" width="96" alt="SPROuT logo: a seedling on a teal tile"></a>
+<a href="https://cuni-sprout.github.io/"><img src="https://cuni-sprout.github.io/assets/logo/sprout_tile.png" width="96" alt="SPROuT logo: a seedling on a light tile"></a>
 
 # `.github`
 
